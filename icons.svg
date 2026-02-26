@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="icon-brand" viewBox="0 0 24 24">
+      <path
+        d="M6 15.6c0-4.6 3.6-8.2 8.1-8.2h3.9v3.9c0 4.6-3.6 8.2-8.1 8.2H6z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M12 18.8V9.6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+      <path
+        d="M12 13.3l4.2-4.2"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+    </symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24">
+      <path
+        d="M3.8 11.2L12 4.3l8.2 6.9"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M6.7 10.4V19h10.6v-8.6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M10 19v-4.9h4V19"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </symbol>
+    <symbol id="icon-about" viewBox="0 0 24 24">
+      <circle
+        cx="12"
+        cy="8.2"
+        r="3.4"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+      <path
+        d="M5.4 19.2c.5-3.7 2.9-5.7 6.6-5.7s6 2 6.6 5.7"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+      <path
+        d="M4.2 4.8h2.4M17.4 4.8h2.4"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+    </symbol>
+    <symbol id="icon-services" viewBox="0 0 24 24">
+      <rect
+        x="4.1"
+        y="4.3"
+        width="15.8"
+        height="15.4"
+        rx="3.2"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+      <path
+        d="M8 9.1h8.1M8 12.1h8.1M8 15.1h4.5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+    </symbol>
+    <symbol id="icon-results" viewBox="0 0 24 24">
+      <path
+        d="M4.5 18.4h15"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+      <path
+        d="M6.4 15.2l3.7-3.7 2.8 2.8 4.5-5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <circle cx="6.4" cy="15.2" r="1.1" fill="currentColor" />
+      <circle cx="10.1" cy="11.5" r="1.1" fill="currentColor" />
+      <circle cx="12.9" cy="14.3" r="1.1" fill="currentColor" />
+      <circle cx="17.4" cy="9.3" r="1.1" fill="currentColor" />
+    </symbol>
+    <symbol id="icon-prices" viewBox="0 0 24 24">
+      <path
+        d="M6.2 8.1h11.6M7.3 12h9.4M9.1 15.9h5.8"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+      <rect
+        x="4.2"
+        y="5"
+        width="15.6"
+        height="14"
+        rx="3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+    </symbol>
+    <symbol id="icon-contacts" viewBox="0 0 24 24">
+      <path
+        d="M5.2 7.2A2.7 2.7 0 0 1 7.9 4.5h8.2a2.7 2.7 0 0 1 2.7 2.7v9.7a2.7 2.7 0 0 1-2.7 2.7H7.9a2.7 2.7 0 0 1-2.7-2.7V7.2z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+      <path
+        d="M6.1 8.1l5.9 4.8 5.9-4.8"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24">
+      <path
+        d="M12 5.2v13.6M5.2 12h13.6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.9"
+        stroke-linecap="round"
+      />
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+      <path
+        d="M15.7 5.7l-6.4 6.3 6.4 6.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path
+        d="M8.3 5.7l6.4 6.3-6.4 6.3"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path
+        d="M5.3 7.7h13.4M5.3 12h13.4M5.3 16.3h9"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+      />
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path
+        d="M6.2 6.2l11.6 11.6M17.8 6.2L6.2 17.8"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.9"
+        stroke-linecap="round"
+      />
+    </symbol>
+  </defs>
+</svg>

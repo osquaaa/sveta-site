@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Контакты Светланы Пирожковой: запись на консультацию по питанию, мессенджеры, соцсети и форма обратной связи."
+    />
+    <title>Контакты — Светлана Пирожкова</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contacts">
+    <div class="page-bg" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <div class="transition-overlay" id="transitionOverlay"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">СП</span>
+        <span class="brand-text">
+          <span class="brand-title">Светлана Пирожкова</span>
+          <span class="brand-subtitle">Консультант по питанию</span>
+        </span>
+      </a>
+
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-page-link="home">Главная</a>
+        <a href="about.html" data-page-link="about">О специалисте</a>
+        <a href="services.html" data-page-link="services">Услуги</a>
+        <a href="results.html" data-page-link="results">Результаты</a>
+        <a href="prices.html" data-page-link="prices">Цены</a>
+        <a href="contacts.html" data-page-link="contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="#booking-form">Записаться</a>
+    </header>
+
+    <aside class="floating-rail" aria-label="Быстрая навигация по страницам">
+      <a class="rail-link" href="index.html" data-page-link="home" title="Главная">Гл</a>
+      <a class="rail-link" href="about.html" data-page-link="about" title="О специалисте">О</a>
+      <a class="rail-link" href="services.html" data-page-link="services" title="Услуги">Ус</a>
+      <a class="rail-link" href="results.html" data-page-link="results" title="Результаты">Ре</a>
+      <a class="rail-link" href="prices.html" data-page-link="prices" title="Цены">Цн</a>
+      <a class="rail-link" href="contacts.html" data-page-link="contacts" title="Контакты">Кт</a>
+    </aside>
+
+    <main>
+      <section class="section container">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Контакты</p>
+            <h1>Запишитесь на консультацию и начните путь к стабильному самочувствию</h1>
+            <p class="lead">
+              Ответ в течение одного рабочего дня. Перед стартом обсудим запрос, формат работы и
+              удобный график сессий.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="contact-grid">
+          <div class="contact-list">
+            <article class="glass-card contact-item" data-reveal>
+              <small>Мессенджеры</small>
+              <h3>Telegram / WhatsApp</h3>
+              <p>
+                <a href="https://t.me/" target="_blank" rel="noopener">t.me/sveta_nutri</a> ·
+                <a href="https://wa.me/79990000000" target="_blank" rel="noopener">+7 999 000 00 00</a>
+              </p>
+            </article>
+            <article class="glass-card contact-item" data-reveal>
+              <small>Соцсети</small>
+              <h3>Instagram / YouTube</h3>
+              <p>
+                <a href="https://instagram.com/" target="_blank" rel="noopener">@sveta.nutri</a> ·
+                <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube канал</a>
+              </p>
+            </article>
+            <article class="glass-card contact-item" data-reveal>
+              <small>Email</small>
+              <h3>Для персональных и корпоративных запросов</h3>
+              <p><a href="mailto:hello@sveta-nutri.ru">hello@sveta-nutri.ru</a></p>
+            </article>
+            <article class="glass-card contact-item" data-reveal>
+              <small>Формат встреч</small>
+              <h3>Онлайн по всему миру</h3>
+              <p>Консультации в Zoom и сопровождение в мессенджере.</p>
+            </article>
+          </div>
+
+          <form class="glass-card booking-form" id="booking-form" data-reveal>
+            <h3>Форма записи</h3>
+            <p class="form-intro">
+              Оставьте контакт и кратко опишите задачу. Я подготовлю подходящий формат.
+            </p>
+            <div class="form-grid form-grid-wrap">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" placeholder="Ваше имя" required />
+              </div>
+              <div class="field">
+                <label for="phone">Телефон / Telegram</label>
+                <input id="phone" name="phone" type="text" placeholder="+7..." required />
+              </div>
+              <div class="field">
+                <label for="goal">Основной запрос</label>
+                <select id="goal" name="goal">
+                  <option>Снижение веса</option>
+                  <option>Энергия и режим</option>
+                  <option>Пищевое поведение</option>
+                  <option>Индивидуально / другое</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="package">Интересующий формат</label>
+                <select id="package" name="package">
+                  <option>Стартовая консультация</option>
+                  <option>Пакет 8 недель</option>
+                  <option>Пакет 12 недель</option>
+                  <option>Нужна рекомендация</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" placeholder="Коротко: что сейчас беспокоит, какие цели и сроки."></textarea>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="submit">Отправить заявку</button>
+              <span class="consent-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="map-wrap" data-reveal>
+          <iframe
+            title="Карта расположения"
+            loading="lazy"
+            src="https://yandex.ru/map-widget/v1/?ll=37.620070%2C55.753630&amp;pt=37.620070%2C55.753630%2Cpm2gnm&amp;z=12"
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="section container">
+        <article class="cta-panel" data-reveal>
+          <h2>Первый шаг занимает 2 минуты</h2>
+          <p>
+            Оставьте заявку, и мы согласуем удобное время для вводной консультации. Без давления и
+            с четким пониманием, какой формат подойдет именно вам.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="#booking-form">Заполнить форму</a>
+            <a class="btn btn-ghost" href="prices.html">Смотреть тарифы</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

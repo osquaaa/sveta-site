@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Персональный сайт Светланы Пирожковой: консультант по питанию из Краснодара, личный результат -23 кг, 5+ лет практики и сопровождение без жестких диет."
+    />
+    <title>Светлана Пирожкова — консультант по питанию</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="page-bg" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <div class="transition-overlay" id="transitionOverlay"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">СП</span>
+        <span class="brand-text">
+          <span class="brand-title">Светлана Пирожкова</span>
+          <span class="brand-subtitle">Консультант по питанию</span>
+        </span>
+      </a>
+
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-page-link="home">Главная</a>
+        <a href="about.html" data-page-link="about">О специалисте</a>
+        <a href="services.html" data-page-link="services">Услуги</a>
+        <a href="results.html" data-page-link="results">Результаты</a>
+        <a href="prices.html" data-page-link="prices">Цены</a>
+        <a href="contacts.html" data-page-link="contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="contacts.html#booking-form">Записаться</a>
+    </header>
+
+    <aside class="floating-rail" aria-label="Быстрая навигация по страницам">
+      <a class="rail-link" href="index.html" data-page-link="home" title="Главная">Гл</a>
+      <a class="rail-link" href="about.html" data-page-link="about" title="О специалисте">О</a>
+      <a class="rail-link" href="services.html" data-page-link="services" title="Услуги">Ус</a>
+      <a class="rail-link" href="results.html" data-page-link="results" title="Результаты">Ре</a>
+      <a class="rail-link" href="prices.html" data-page-link="prices" title="Цены">Цн</a>
+      <a class="rail-link" href="contacts.html" data-page-link="contacts" title="Контакты">Кт</a>
+    </aside>
+
+    <main>
+      <section class="hero container" id="hero">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Персональный бренд нутрициолога</p>
+          <h1>Питание, в котором телу спокойно, а результат устойчивый</h1>
+          <p class="hero-positioning">
+            Я Светлана Пирожкова, консультант по питанию. Мне 59 лет, я живу в Краснодаре и помогаю
+            снижать вес через изменение привычек, а не через строгие диеты.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contacts.html#booking-form">Записаться на консультацию</a>
+            <a class="btn btn-ghost" href="services.html">Посмотреть формат работы</a>
+          </div>
+          <div class="hero-note"><b>Личный путь:</b> от 98 кг к стабильному результату -23 кг</div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-photo-wrap">
+            <img
+              class="hero-photo"
+              data-parallax
+              src="https://sun9-74.userapi.com/s/v1/ig2/HKhQ06IsxgYNb72LxdufcRFLm0bW5_VIXjUg2QEwQb-YBhx1KqmngAupvdkoBCmtKsKzA_YFaCykUyjs2ZsaP1my.jpg?quality=95&as=32x48,48x72,72x109,108x163,160x241,240x362,360x543,480x724,540x815,640x966,720x1087,1080x1630,1159x1749&from=bu&cs=1159x0"
+              alt="Нутрициолог Светлана Пирожкова"
+            />
+          </div>
+          <div class="hero-chip is-top">
+            <b>-23 кг</b>
+            <span>мой личный результат без крайностей и диетических качелей</span>
+          </div>
+          <div class="hero-chip is-bottom">
+            <b>5+ лет</b>
+            <span>консультирую по питанию и сопровождаю до устойчивого результата</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">О нутрициологе</p>
+            <h2>Личный путь, который помогает понять клиента с первого шага</h2>
+          </div>
+          <a class="btn btn-ghost" href="about.html">История и подход</a>
+        </div>
+
+        <div class="split-layout">
+          <article class="glass-card story-card" data-reveal>
+            <p>
+              По профессии я бухгалтер. С молодости я постоянно пыталась похудеть: диеты,
+              ограничения, таблетки, процедуры. Вес уходил и возвращался снова.
+            </p>
+            <p>
+              Когда вес дошел до 98 кг, я сделала главный вывод: работает не диета, а система
+              привычек. Мой личный результат -23 кг, и этому я обучаю клиентов.
+            </p>
+          </article>
+
+          <div class="metrics-grid" data-reveal>
+            <article class="glass-card metric">
+              <b>59 лет</b>
+              <span>практичный подход без крайностей, основанный на реальном жизненном опыте</span>
+            </article>
+            <article class="glass-card metric">
+              <b>98 кг</b>
+              <span>максимальный вес в прошлом, через который я прошла лично</span>
+            </article>
+            <article class="glass-card metric">
+              <b>5+ лет</b>
+              <span>работаю консультантом по питанию и сопровождаю клиентов</span>
+            </article>
+            <article class="glass-card metric">
+              <b>-5 ... -77 кг</b>
+              <span>диапазон результатов клиентов, включая кейсы +2 кг мышечной массы</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="services">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Услуги</p>
+            <h2>Гибкие форматы: от диагностики питания до долгого сопровождения</h2>
+          </div>
+          <a class="btn btn-ghost" href="services.html">Все услуги</a>
+        </div>
+
+        <div class="service-grid">
+          <article class="glass-card service-card" data-reveal>
+            <h3>Стартовая консультация</h3>
+            <p>Глубокий разбор питания, режима и текущих симптомов + дорожная карта на 4 недели.</p>
+            <div class="link-row">
+              <a class="link-inline" href="prices.html">Смотреть стоимость</a>
+            </div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Персональный пакет 8 недель</h3>
+            <p>Пошаговая коррекция рациона, привычек и пищевого поведения с поддержкой в мессенджере.</p>
+            <div class="link-row">
+              <a class="link-inline" href="services.html">Что входит</a>
+            </div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Сопровождение 3 месяца</h3>
+            <p>Для тех, кто хочет не разовый план, а новую устойчивую систему питания и энергии.</p>
+            <div class="link-row">
+              <a class="link-inline" href="contacts.html">Обсудить формат</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="results">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Результаты</p>
+            <h2>Фото до/после и реальные трансформации клиентов</h2>
+          </div>
+          <a class="btn btn-ghost" href="results.html">Все кейсы</a>
+        </div>
+
+        <div class="before-after-carousel" data-home-carousel>
+          <button class="carousel-btn prev" type="button" aria-label="Предыдущий слайд">
+            <svg aria-hidden="true"><use href="icons.svg#icon-arrow-left"></use></svg>
+          </button>
+          <div class="before-after-grid">
+            <article class="glass-card ba-card" data-reveal>
+              <div class="ba-image">
+                <img
+                  src="https://sun9-57.userapi.com/s/v1/ig2/q6MYsByanZNNOdedk3UMUMKfLjmdSj6Ugu6Hezpkka_qhGLUgC50UjfVzbeCtMkG6Ps1cLTVO4mqp2b5tDDTOlfo.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x361,480x481,540x541,640x641,720x721,1080x1082,1170x1172&from=bu&u=qvqXGwsgzgP6BVymUb6PvrBvmfnMeZfsRywdzCs9lkw&cs=640x0"
+                  alt="Результат клиентки за 12 недель"
+                />
+                <span class="ba-label">-8 кг за 12 недель</span>
+              </div>
+              <div class="ba-content">
+                <h3>Анна, 34</h3>
+                <p>Снизили тягу к сладкому, выровняли сон и мягко скорректировали вес.</p>
+              </div>
+            </article>
+            <article class="glass-card ba-card" data-reveal>
+              <div class="ba-image">
+                <img
+                  src="https://sun9-85.userapi.com/s/v1/ig2/OEyvlMPCDfBLgGyP9lw-98H8HP1E-qc2FBXJJ6yXMAD587MWMW8MPrg5Z4KC5gnfCOduskxW9J7IkCRvG7vVYMn-.jpg?quality=95&as=32x32,48x47,72x71,108x107,160x158,240x237,360x355,480x474,540x533,640x632,720x711,1080x1066,1170x1155&from=bu&u=LfCKoQX2Vk6W1SZf9AOFZSHzrtnjM2Kn8XS8XSaRiI8&cs=640x0"
+                  alt="Изменения состава тела клиентки"
+                />
+                <span class="ba-label">Талия -9 см</span>
+              </div>
+              <div class="ba-content">
+                <h3>Елена, 41</h3>
+                <p>Сфокусировались на дефицитах и ритме питания, ушли от строгих диет.</p>
+              </div>
+            </article>
+            <article class="glass-card ba-card" data-reveal>
+              <div class="ba-image">
+                <img
+                  src="https://sun9-6.userapi.com/s/v1/ig2/q0sj7Lt56yZIhyHuuP5ePCF5YNOwutD4PdaIHDzLrpD_yt34mm75cb7fxKuiSP4Vn_PO5ybo-VlKjyscEFbZSebF.jpg?quality=95&as=32x33,48x50,72x75,108x112,160x166,240x249,360x373,480x498,540x560,640x664,720x747,1080x1120,1234x1280&from=bu&u=ZGostZ6TR3-1pfMiz1Vk84tUcWm_oJ-0EINE86Uj4uo&cs=1234x0"
+                  alt="Клиентка до и после программы"
+                />
+                <span class="ba-label">Энергия + стабильный вес</span>
+              </div>
+              <div class="ba-content">
+                <h3>Мария, 29</h3>
+                <p>Нормализовали пищевое поведение и уровень энергии в течение дня.</p>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Следующий слайд">
+            <svg aria-hidden="true"><use href="icons.svg#icon-arrow-right"></use></svg>
+          </button>
+          <div class="carousel-dots" aria-label="Пагинация карусели"></div>
+        </div>
+      </section>
+
+      <section class="section container" id="reviews">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Отзывы</p>
+            <h2>Что чувствуют клиенты после работы</h2>
+          </div>
+        </div>
+        <div class="testimonial-grid">
+          <article class="glass-card testimonial" data-reveal>
+            <p>
+              «Я пришла с вечной усталостью и постоянными срывами. Через 2 месяца впервые за
+              несколько лет у меня стабильный аппетит, ровная энергия и спокойствие вокруг еды».
+            </p>
+            <footer>Дарья, предприниматель</footer>
+          </article>
+          <article class="glass-card testimonial" data-reveal>
+            <p>
+              «Понравилось, что без запретов. План адаптирован под мой график, поэтому я не
+              “начинала заново каждый понедельник”, а реально изменила привычки».
+            </p>
+            <footer>Кристина, маркетолог</footer>
+          </article>
+          <article class="glass-card testimonial" data-reveal>
+            <p>
+              «Светлана сочетает экспертность и заботу: понятно объясняет, что и зачем мы делаем,
+              и поддерживает на каждом этапе».
+            </p>
+            <footer>Ольга, HR-директор</footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="cta">
+        <article class="cta-panel" data-reveal>
+          <h2>Готовы перейти к питанию, которое работает в реальной жизни?</h2>
+          <p>
+            На первой встрече определим приоритеты, разберем текущие привычки и соберем понятный
+            план, который можно внедрить уже с первой недели.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="contacts.html#booking-form">Записаться на консультацию</a>
+            <a class="btn btn-ghost" href="prices.html">Изучить тарифы</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section container" id="faq">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Мини-FAQ</p>
+            <h2>Коротко о частых вопросах</h2>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <article class="glass-card faq-item is-open" data-reveal>
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span>Нужно ли сдавать анализы до консультации?</span>
+              <span class="faq-icon">
+                <svg aria-hidden="true"><use href="icons.svg#icon-plus"></use></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Не обязательно. На первой встрече определим, что действительно важно в вашем случае.</p>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card faq-item" data-reveal>
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Я не готова к строгому меню, это подойдет?</span>
+              <span class="faq-icon">
+                <svg aria-hidden="true"><use href="icons.svg#icon-plus"></use></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Да. Работа строится вокруг гибких принципов и подстройки под ваш ритм жизни.</p>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card faq-item" data-reveal>
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Можно ли работать онлайн из другого города?</span>
+              <span class="faq-icon">
+                <svg aria-hidden="true"><use href="icons.svg#icon-plus"></use></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Да, консультации и сопровождение проходят полностью онлайн.</p>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card faq-item" data-reveal>
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Сколько времени нужно, чтобы увидеть изменения?</span>
+              <span class="faq-icon">
+                <svg aria-hidden="true"><use href="icons.svg#icon-plus"></use></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Первые изменения в самочувствии чаще всего заметны через 2–3 недели.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

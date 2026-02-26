@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Услуги Светланы Пирожковой: консультации по питанию, персональное сопровождение и работа с пищевыми привычками без жестких диет."
+    />
+    <title>Услуги — Светлана Пирожкова</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="services">
+    <div class="page-bg" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <div class="transition-overlay" id="transitionOverlay"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">СП</span>
+        <span class="brand-text">
+          <span class="brand-title">Светлана Пирожкова</span>
+          <span class="brand-subtitle">Консультант по питанию</span>
+        </span>
+      </a>
+
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-page-link="home">Главная</a>
+        <a href="about.html" data-page-link="about">О специалисте</a>
+        <a href="services.html" data-page-link="services">Услуги</a>
+        <a href="results.html" data-page-link="results">Результаты</a>
+        <a href="prices.html" data-page-link="prices">Цены</a>
+        <a href="contacts.html" data-page-link="contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="contacts.html#booking-form">Записаться</a>
+    </header>
+
+    <aside class="floating-rail" aria-label="Быстрая навигация по страницам">
+      <a class="rail-link" href="index.html" data-page-link="home" title="Главная">Гл</a>
+      <a class="rail-link" href="about.html" data-page-link="about" title="О специалисте">О</a>
+      <a class="rail-link" href="services.html" data-page-link="services" title="Услуги">Ус</a>
+      <a class="rail-link" href="results.html" data-page-link="results" title="Результаты">Ре</a>
+      <a class="rail-link" href="prices.html" data-page-link="prices" title="Цены">Цн</a>
+      <a class="rail-link" href="contacts.html" data-page-link="contacts" title="Контакты">Кт</a>
+    </aside>
+
+    <main>
+      <section class="section container">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Услуги</p>
+            <h1>Форматы работы, которые подстраиваются под ваш ритм</h1>
+            <p class="lead">
+              От одной диагностической консультации до полного сопровождения с поддержкой между
+              сессиями. Каждый формат строится вокруг ваших целей и состояния здоровья.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="contacts.html#booking-form">Выбрать формат</a>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="service-grid">
+          <article class="glass-card service-card" data-reveal>
+            <h3>Диагностика питания</h3>
+            <p>Разбор текущего рациона, режима, лабораторных данных и факторов образа жизни.</p>
+            <div class="link-row"><a class="link-inline" href="prices.html">Стоимость</a></div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Индивидуальная консультация</h3>
+            <p>План изменений на 4 недели с четкими шагами, примерами меню и фокусом на привычки.</p>
+            <div class="link-row"><a class="link-inline" href="contacts.html">Запросить слот</a></div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Пакет «Баланс» 8 недель</h3>
+            <p>2 встречи, персональные рекомендации, корректировка питания и поддержка в чате.</p>
+            <div class="link-row"><a class="link-inline" href="prices.html">Сравнить пакеты</a></div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Пакет «Трансформация» 12 недель</h3>
+            <p>Глубокая работа с телом, стрессом, режимом сна и пищевым поведением в динамике.</p>
+            <div class="link-row"><a class="link-inline" href="contacts.html#booking-form">Записаться</a></div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Сопровождение после программы</h3>
+            <p>Поддерживающие мини-сессии и контрольные корректировки для закрепления результата.</p>
+            <div class="link-row"><a class="link-inline" href="contacts.html">Обсудить</a></div>
+          </article>
+          <article class="glass-card service-card" data-reveal>
+            <h3>Корпоративные лекции</h3>
+            <p>Лекции для команд о питании, энергии и профилактике выгорания на работе.</p>
+            <div class="link-row"><a class="link-inline" href="contacts.html">Оставить запрос</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Пакеты</p>
+            <h2>Выберите глубину и темп работы</h2>
+          </div>
+          <a class="btn btn-ghost" href="prices.html">Полная таблица цен</a>
+        </div>
+
+        <div class="package-grid">
+          <article class="glass-card package" data-reveal>
+            <h3>Start</h3>
+            <p>Разовая консультация и маршрут на первый месяц.</p>
+            <div class="price">9 500 ₽ <span>/ 90 мин</span></div>
+            <ul class="feature-list">
+              <li>Сбор анамнеза и разбор питания</li>
+              <li>План коррекции на 4 недели</li>
+              <li>Список анализов (по показаниям)</li>
+            </ul>
+          </article>
+          <article class="glass-card package is-featured" data-reveal>
+            <span class="package-badge">Хит</span>
+            <h3>Balance 8</h3>
+            <p>Для мягкого, но устойчивого внедрения новых привычек.</p>
+            <div class="price">38 000 ₽ <span>/ 8 недель</span></div>
+            <ul class="feature-list">
+              <li>2 стратегические сессии</li>
+              <li>Поддержка в мессенджере 5/7</li>
+              <li>Корректировки рациона в процессе</li>
+              <li>Работа с пищевым поведением</li>
+            </ul>
+          </article>
+          <article class="glass-card package" data-reveal>
+            <h3>Transform 12</h3>
+            <p>Глубокая перестройка питания и образа жизни.</p>
+            <div class="price">59 000 ₽ <span>/ 12 недель</span></div>
+            <ul class="feature-list">
+              <li>4 консультации по 75 минут</li>
+              <li>Поддержка 7/7</li>
+              <li>Контрольные срезы и трекинг</li>
+              <li>План удержания результата</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Что входит в консультацию</p>
+            <h2>Не только рацион, но и логика изменений</h2>
+          </div>
+        </div>
+
+        <div class="split-layout">
+          <article class="glass-card story-card" data-reveal>
+            <p>Каждая консультация строится по четкой структуре, чтобы вы понимали шаги и смысл каждого изменения.</p>
+            <ul class="feature-list">
+              <li>Анализ симптомов, режима дня и текущего питания</li>
+              <li>Приоритеты на ближайшие 2–4 недели</li>
+              <li>Персональные рекомендации по питанию и образу жизни</li>
+              <li>Шаблоны приемов пищи и продуктовые ориентиры</li>
+              <li>Протокол наблюдения за самочувствием</li>
+            </ul>
+          </article>
+          <article class="glass-card story-card" data-reveal>
+            <p>
+              Главная цель консультации: чтобы вы вышли с конкретным и выполнимым планом. Без
+              перегруза и “идеальных схем”, которые сложно поддерживать.
+            </p>
+            <p>
+              Важно не просто «что есть», а как встроить изменения в ваш график, семью, работу и
+              уровень стресса.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="contacts.html#booking-form">Записаться на первую встречу</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-top" data-reveal>
+          <div class="intro">
+            <p class="eyebrow">Для кого подходит</p>
+            <h2>Работа особенно полезна, если вам знакомы эти задачи</h2>
+          </div>
+        </div>
+        <div class="audience-grid">
+          <article class="glass-card audience-card" data-reveal>
+            <h3>Хроническая усталость</h3>
+            <p>Низкий уровень энергии, перепады аппетита, сложности с концентрацией.</p>
+          </article>
+          <article class="glass-card audience-card" data-reveal>
+            <h3>Срывы и “качели”</h3>
+            <p>Ограничения, после которых возвращаются переедания и чувство вины.</p>
+          </article>
+          <article class="glass-card audience-card" data-reveal>
+            <h3>Запрос на снижение веса</h3>
+            <p>Нужна не быстрая диета, а безопасная долгосрочная стратегия.</p>
+          </article>
+          <article class="glass-card audience-card" data-reveal>
+            <h3>Восстановление после стресса</h3>
+            <p>Нужно вернуть режим, базовую опору и предсказуемость самочувствия.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
